@@ -1,5 +1,4 @@
 # NSL Recognition
----
 
 This project investigates CNN-based Nepali Sign Language character recognition through the implementation and evaluation of deep learning architectures. It aims to explore potential improvements in model performance, generalization, and recognition accuracy using an existing NSL dataset and research.
 
