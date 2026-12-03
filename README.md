@@ -31,6 +31,8 @@ To run the project locally, follow the following steps
     ```
 
 3) Download the dataset
+
+
     _Note: Ensure that you have installed the requirements before running the command below:_
     ```bash
         hf download Birat-Poudel/Nepali-Sign-Language-Character-Dataset --repo-type dataset --local-dir dataset/                            
