@@ -38,5 +38,15 @@ To run the project locally, follow the following steps
         hf download Birat-Poudel/Nepali-Sign-Language-Character-Dataset --repo-type dataset --local-dir dataset/                            
     ```
 
+4) Setting up Pre-commit hook:
+    This repo has a pre-commit hook. To set it up run the following commands in order:
+    
+    ```bash
+        pip install pre-commit
+    ```
+
+    ```bash
+        pre-commit install
+    ```
 ## License
 This project uses the MIT License. 
