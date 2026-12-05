@@ -5,7 +5,7 @@ repos:
         name: sync requirements.txt with venv
         entry: python sync_requirements.py
         language: system          # use the project's venv, not an isolated pre-commit env
-        types: [python]           # runs when .py files are staged; swap for `always_run: true` to run on every commit
+        types_or: [python,jupyter]           # runs when .py files are staged; swap for `always_run: true` to run on every commit
         pass_filenames: false
 
       - id: pip-check
