@@ -1,0 +1,11 @@
+{
+  "cross_split_duplicate_groups": 0,
+  "cross_split_unique_paths": 0,
+  "full_training_allowed": true,
+  "hash_group_count": 53329,
+  "integrity_errors": [],
+  "seed": 42,
+  "sha256_method": "SHA-256 of original image file bytes",
+  "unique_image_paths_hashed": 54000,
+  "within_split_or_same_split_duplicate_groups": 668
+}

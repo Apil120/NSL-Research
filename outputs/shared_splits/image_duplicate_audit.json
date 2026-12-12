@@ -1,0 +1,24 @@
+{
+  "cross_split_duplicate_groups_by_split_pair": {
+    "test__train": 128,
+    "test__validation": 30,
+    "train__validation": 138
+  },
+  "cross_split_exact_duplicate_groups": 296,
+  "different_path_exact_duplicate_groups_total": 668,
+  "near_duplicate_note": "Exact hashing cannot establish whether visually similar images with different file bytes are near-duplicates.",
+  "near_duplicates_checked": false,
+  "sha256_method": "SHA-256 of original image file bytes",
+  "unique_affected_paths_by_split": {
+    "test": 158,
+    "train": 267,
+    "validation": 168
+  },
+  "unique_affected_paths_by_split_pair": {
+    "test__train": 256,
+    "test__validation": 60,
+    "train__validation": 277
+  },
+  "unique_image_paths_hashed": 54000,
+  "within_one_split_exact_duplicate_groups": 372
+}

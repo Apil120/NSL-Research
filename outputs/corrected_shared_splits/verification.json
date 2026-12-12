@@ -1,0 +1,350 @@
+{
+  "all_36_classes_present_in_each_split": true,
+  "all_referenced_images_exist": true,
+  "class_distributions": {
+    "test": {
+      "0": 225,
+      "1": 225,
+      "10": 225,
+      "11": 225,
+      "12": 225,
+      "13": 225,
+      "14": 225,
+      "15": 225,
+      "16": 225,
+      "17": 225,
+      "18": 225,
+      "19": 225,
+      "2": 225,
+      "20": 225,
+      "21": 225,
+      "22": 225,
+      "23": 225,
+      "24": 225,
+      "25": 225,
+      "26": 225,
+      "27": 225,
+      "28": 225,
+      "29": 225,
+      "3": 225,
+      "30": 225,
+      "31": 225,
+      "32": 225,
+      "33": 225,
+      "34": 225,
+      "35": 225,
+      "4": 225,
+      "5": 225,
+      "6": 225,
+      "7": 225,
+      "8": 225,
+      "9": 225
+    },
+    "train": {
+      "0": 1050,
+      "1": 1050,
+      "10": 1050,
+      "11": 1050,
+      "12": 1050,
+      "13": 1050,
+      "14": 1050,
+      "15": 1050,
+      "16": 1050,
+      "17": 1050,
+      "18": 1050,
+      "19": 1050,
+      "2": 1050,
+      "20": 1050,
+      "21": 1050,
+      "22": 1050,
+      "23": 1050,
+      "24": 1050,
+      "25": 1050,
+      "26": 1050,
+      "27": 1050,
+      "28": 1050,
+      "29": 1050,
+      "3": 1050,
+      "30": 1050,
+      "31": 1050,
+      "32": 1050,
+      "33": 1050,
+      "34": 1050,
+      "35": 1050,
+      "4": 1050,
+      "5": 1050,
+      "6": 1050,
+      "7": 1050,
+      "8": 1050,
+      "9": 1050
+    },
+    "validation": {
+      "0": 225,
+      "1": 225,
+      "10": 225,
+      "11": 225,
+      "12": 225,
+      "13": 225,
+      "14": 225,
+      "15": 225,
+      "16": 225,
+      "17": 225,
+      "18": 225,
+      "19": 225,
+      "2": 225,
+      "20": 225,
+      "21": 225,
+      "22": 225,
+      "23": 225,
+      "24": 225,
+      "25": 225,
+      "26": 225,
+      "27": 225,
+      "28": 225,
+      "29": 225,
+      "3": 225,
+      "30": 225,
+      "31": 225,
+      "32": 225,
+      "33": 225,
+      "34": 225,
+      "35": 225,
+      "4": 225,
+      "5": 225,
+      "6": 225,
+      "7": 225,
+      "8": 225,
+      "9": 225
+    }
+  },
+  "complete_dataset_coverage": true,
+  "cross_split_sha256_duplicate_groups": 0,
+  "cross_split_sha256_unique_paths": 0,
+  "dataset_root_relative_to_repository": "dataset/NSL/NSL",
+  "duplicate_path_counts": {
+    "test": {
+      "duplicate_path_groups": 0,
+      "extra_duplicate_rows": 0
+    },
+    "train": {
+      "duplicate_path_groups": 0,
+      "extra_duplicate_rows": 0
+    },
+    "validation": {
+      "duplicate_path_groups": 0,
+      "extra_duplicate_rows": 0
+    }
+  },
+  "full_training_allowed": true,
+  "groups_with_multiple_paths": 668,
+  "hash_group_count": 53329,
+  "image_duplicate_audit_file": "image_duplicate_audit.json",
+  "image_duplicate_audit_sha256": "4e1ec02fb0dc1039e278f16c483e42b8dd6eb0e9ab579cddeb1deb8d828b3c91",
+  "integrity_errors": [],
+  "manifest_rows": {
+    "test": 8100,
+    "train": 37800,
+    "validation": 8100
+  },
+  "manifest_sha256": {
+    "test": "96393aea8afc7721c034debbfe2fe19b5f97d61c657ceed4a97db53a7adb643c",
+    "train": "81bd24527302bbfab4cf0e0bf29da7da1c0358626af612074772dc75f28df08d",
+    "validation": "b40935b55b76c334b0efad7b3676c0dd4489b6d544a1db2e8ba57b24de25d348"
+  },
+  "method": "Sorted enumeration; SHA-256 grouping; per-class deterministic seed; 70/15/15 assignment.",
+  "per_class_target_counts": {
+    "0": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "1": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "10": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "11": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "12": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "13": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "14": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "15": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "16": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "17": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "18": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "19": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "2": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "20": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "21": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "22": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "23": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "24": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "25": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "26": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "27": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "28": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "29": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "3": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "30": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "31": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "32": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "33": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "34": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "35": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "4": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "5": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "6": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "7": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "8": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    },
+    "9": {
+      "test": 225,
+      "train": 1050,
+      "validation": 225
+    }
+  },
+  "per_split_ratio": {
+    "test": 0.15,
+    "train": 0.7,
+    "validation": 0.15
+  },
+  "schema_version": 2,
+  "seed": 42,
+  "source_manifest_mode": "enumerated dataset files",
+  "split_ratios": {
+    "test": 0.15,
+    "train": 0.7,
+    "validation": 0.15
+  }
+}

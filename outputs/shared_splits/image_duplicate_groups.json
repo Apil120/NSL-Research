@@ -1,0 +1,2371 @@
+{
+  "02ba18839ba678c59ef9788d9fc2e2567048db41d026332164bb342f24e90e94": {
+    "train": [
+      "Plain Background/29/331.jpg"
+    ],
+    "validation": [
+      "Plain Background/29/330.jpg"
+    ]
+  },
+  "0420dc3a2b8acf2e110de431666bee6913c5cb1e11e2c348df800acc61f30f76": {
+    "test": [
+      "Random Background/34/30.jpg"
+    ],
+    "train": [
+      "Random Background/34/29.jpg"
+    ]
+  },
+  "04f1f3a20efdd5c06234933322b814bd53e45dce10f94e7f58a1562671f49062": {
+    "test": [
+      "Random Background/28/385.jpg"
+    ],
+    "train": [
+      "Random Background/28/384.jpg"
+    ]
+  },
+  "05eafcfe42397f58d250fa4094c558f9d9be926cdeaa52dfb11c8673f36d8a87": {
+    "train": [
+      "Random Background/15/458.jpg"
+    ],
+    "validation": [
+      "Plain Background/15/729.jpg"
+    ]
+  },
+  "07120f40ea2fa1347c69d6e917fd74b56327ae55a5d85a08a9209c4763e38cb4": {
+    "test": [
+      "Plain Background/29/467.jpg"
+    ],
+    "train": [
+      "Plain Background/29/468.jpg"
+    ]
+  },
+  "0799fc565546e9576dacad41a58faf16006b59dd69c4e7f518b5f0e2c7c37582": {
+    "test": [
+      "Random Background/28/179.jpg"
+    ],
+    "validation": [
+      "Random Background/28/190.jpg"
+    ]
+  },
+  "07e1320ddd9522fe688d90d8a720dff753f8b78bd8e8e260ed73e6d713dd9269": {
+    "train": [
+      "Plain Background/29/673.jpg"
+    ],
+    "validation": [
+      "Plain Background/29/674.jpg"
+    ]
+  },
+  "0861a9b7de83cbb4642f6bf5b58db5ba92a28602bf380b78dc1429d529bd2787": {
+    "train": [
+      "Plain Background/34/677.jpg"
+    ],
+    "validation": [
+      "Plain Background/34/676.jpg"
+    ]
+  },
+  "0867834c643143591378d312921e7991e8a709fd1fe85c0e75259c6452aa80b1": {
+    "test": [
+      "Plain Background/32/752.jpg"
+    ],
+    "train": [
+      "Plain Background/32/753.jpg"
+    ]
+  },
+  "09cdc7bdd11398dda5fbc6cd6abbe5e84d5dc0ee840c6bf06c6acb0d9bd110f2": {
+    "test": [
+      "Random Background/34/350.jpg"
+    ],
+    "train": [
+      "Random Background/34/349.jpg"
+    ]
+  },
+  "09e5ee2f6d41f0a18e33fce116e1f06b0c740b128201a8fcc01e26958557f757": {
+    "test": [
+      "Plain Background/34/43.jpg"
+    ],
+    "train": [
+      "Plain Background/34/42.jpg"
+    ]
+  },
+  "0a19a7dc56954aadd4a6c0f111bfe42698c1112f512e01e3befd2c6166a6ae8d": {
+    "train": [
+      "Random Background/28/182.jpg"
+    ],
+    "validation": [
+      "Random Background/28/181.jpg"
+    ]
+  },
+  "0a200c83d660baa5d3d5c9ab502cc4159fd2285261836a95aeb08dfb80352f89": {
+    "test": [
+      "Plain Background/28/6.jpg"
+    ],
+    "train": [
+      "Plain Background/28/5.jpg"
+    ]
+  },
+  "0a7331d6dc51ac07d44f8275093671ae9e6c7ee7c5797b945279d5b22f9b8855": {
+    "train": [
+      "Plain Background/28/857.jpg"
+    ],
+    "validation": [
+      "Plain Background/28/858.jpg"
+    ]
+  },
+  "0b7147b616789bf9a777dec5d1e6e824568b26fd320e7c6c73e44b9cf773c2e9": {
+    "train": [
+      "Random Background/15/13.jpg"
+    ],
+    "validation": [
+      "Random Background/15/2.jpg"
+    ]
+  },
+  "0b7ee80da6561bc2d552e9020c4651462eda58bff7b40331e639dc5190937706": {
+    "test": [
+      "Plain Background/29/336.jpg"
+    ],
+    "train": [
+      "Plain Background/29/335.jpg"
+    ]
+  },
+  "0bb43d1264f556a494edfc4fe6b3bb544c52346561dc19f64c5d08c302a3d1e4": {
+    "test": [
+      "Plain Background/15/731.jpg"
+    ],
+    "train": [
+      "Random Background/15/462.jpg"
+    ]
+  },
+  "0deea51fb4de6edf5693b8fe4df67933463497c7fd3f601e18c2c308549a4264": {
+    "test": [
+      "Plain Background/27/173.jpg"
+    ],
+    "train": [
+      "Plain Background/27/172.jpg"
+    ]
+  },
+  "0e0f55b3121bccab1d04a57b47f781386587b0660ad914af26d08ec46e4361a6": {
+    "train": [
+      "Random Background/28/377.jpg"
+    ],
+    "validation": [
+      "Random Background/28/378.jpg"
+    ]
+  },
+  "10701c5507d87e34981d40d1b894c903f828eacd5d76afc0ca499e3aaa9be494": {
+    "train": [
+      "Plain Background/35/945.jpg"
+    ],
+    "validation": [
+      "Plain Background/35/946.jpg"
+    ]
+  },
+  "1129fec75195a4fa1862170edcd1bdafb4a791f0ce78b695259eb0ca42387b3a": {
+    "test": [
+      "Random Background/34/462.jpg"
+    ],
+    "train": [
+      "Random Background/34/461.jpg"
+    ]
+  },
+  "1197e8fb1e1662b6d40fc303023a0715b8578f447443e56d09a1033caa80b06d": {
+    "test": [
+      "Random Background/34/464.jpg"
+    ],
+    "train": [
+      "Random Background/34/465.jpg"
+    ]
+  },
+  "11af2bc77f3aa456136161dbd299536dbe05a6a08e2b4c60f0d75163a0452240": {
+    "train": [
+      "Random Background/14/120.jpg"
+    ],
+    "validation": [
+      "Random Background/14/100.jpg"
+    ]
+  },
+  "12544cf131913489b97b20c0f521319ab464fd84856a97a6114faacf453c5f21": {
+    "test": [
+      "Random Background/33/460.jpg"
+    ],
+    "train": [
+      "Random Background/33/461.jpg"
+    ]
+  },
+  "12cf7bdb62201742615fd60a1d44137b740e73477ce4820ba49d1355931f9147": {
+    "test": [
+      "Random Background/28/330.jpg"
+    ],
+    "train": [
+      "Random Background/28/331.jpg"
+    ]
+  },
+  "12d4b7d5ccea08adb399f4e1eb386d5cb25bb6e05777d2f16e56d709a8fe51b4": {
+    "train": [
+      "Random Background/28/40.jpg"
+    ],
+    "validation": [
+      "Random Background/28/39.jpg"
+    ]
+  },
+  "1326bb061447e2d1ef882f87008225da6f8413d0b27a3ff2547e47b94a014295": {
+    "train": [
+      "Random Background/34/336.jpg"
+    ],
+    "validation": [
+      "Random Background/34/333.jpg"
+    ]
+  },
+  "14884cd78f757f0349ec19c39b8cfcadd6f1311d487de0eb740a3913ea50e63a": {
+    "train": [
+      "Random Background/34/34.jpg"
+    ],
+    "validation": [
+      "Random Background/34/36.jpg"
+    ]
+  },
+  "14c1d203c37f3abe452b08f41c1bef99884500c12c9d9a796c43d4ba4d043665": {
+    "test": [
+      "Random Background/34/27.jpg"
+    ],
+    "train": [
+      "Random Background/34/26.jpg"
+    ]
+  },
+  "17492d5c921e361ad83935628f832feeb5d880dad6a28fda3d710db30d45be40": {
+    "test": [
+      "Random Background/30/128.jpg"
+    ],
+    "train": [
+      "Random Background/30/127.jpg"
+    ]
+  },
+  "175f99723f6e4bd0f433c2abda3e9f58a96550af6524fc81ba043d39e7690ea9": {
+    "train": [
+      "Random Background/14/108.jpg"
+    ],
+    "validation": [
+      "Random Background/14/109.jpg"
+    ]
+  },
+  "1882ddd84ac544f25c4d9c6d895792dba02af9ba718aef5b430ac930f2a2f508": {
+    "train": [
+      "Random Background/28/244.jpg"
+    ],
+    "validation": [
+      "Random Background/28/243.jpg"
+    ]
+  },
+  "19dcfd3638e467aaaf86107c144c873ff1d4b0446deafbdc519fa095e685274f": {
+    "train": [
+      "Plain Background/33/107.jpg"
+    ],
+    "validation": [
+      "Plain Background/33/108.jpg"
+    ]
+  },
+  "19ffc2d9bf52ccfc3b553e233f04ef6de7ffa7f1390c45d3d453ea53d8fb5e68": {
+    "train": [
+      "Random Background/28/129.jpg"
+    ],
+    "validation": [
+      "Random Background/28/130.jpg"
+    ]
+  },
+  "1af0067e7471118141771f256faefca56a926b65a999b8ef42f3d826d4fc3f79": {
+    "train": [
+      "Random Background/15/68.jpg"
+    ],
+    "validation": [
+      "Random Background/15/79.jpg"
+    ]
+  },
+  "1bc7da7549e6ffc58a117c8c5f2f48c0b95dc5ee28ddd1e8ea5f2aa437de913f": {
+    "test": [
+      "Plain Background/30/407.jpg"
+    ],
+    "validation": [
+      "Plain Background/30/406.jpg"
+    ]
+  },
+  "1bed27df23019d0e8e160d3fe537d04aa7cd0319bd196d2a4e17b4f39f822584": {
+    "test": [
+      "Random Background/28/451.jpg"
+    ],
+    "validation": [
+      "Random Background/28/450.jpg"
+    ]
+  },
+  "1e034c962bdacaeb7a938439ab3011624a8da5804f5ab86f80b040ed519e2f27": {
+    "test": [
+      "Random Background/28/403.jpg"
+    ],
+    "train": [
+      "Random Background/28/404.jpg"
+    ]
+  },
+  "1e131ab3a88ef69afdfe323c69852a99f42f72113770ea2f5e46c9dd4f8886d9": {
+    "test": [
+      "Random Background/28/50.jpg"
+    ],
+    "train": [
+      "Random Background/28/51.jpg"
+    ]
+  },
+  "1f54c5ec4a341311006a90f81a64a6167c7628484df170b09a0b1fe4471fca5e": {
+    "test": [
+      "Random Background/34/287.jpg"
+    ],
+    "train": [
+      "Random Background/34/288.jpg"
+    ]
+  },
+  "209051149ec20f45d237614cf19898e7e1592118f63f8e0e314a13b0eab3dc72": {
+    "train": [
+      "Random Background/28/58.jpg"
+    ],
+    "validation": [
+      "Random Background/28/56.jpg"
+    ]
+  },
+  "20cc6b747b9de17081e9cd516360d2647f6b29fccd0fc17e49ad7bf5b6d11e2b": {
+    "test": [
+      "Random Background/28/13.jpg"
+    ],
+    "train": [
+      "Random Background/28/24.jpg"
+    ]
+  },
+  "20e514eeb140cbb2b909f9092b6a54a6ca8eabba1d23a2ea22e1d496ff746a36": {
+    "train": [
+      "Random Background/28/107.jpg"
+    ],
+    "validation": [
+      "Random Background/28/108.jpg"
+    ]
+  },
+  "21109ced557255e66cfad7d42d9da53ef24aee56469e9e5ffd3d08243e3aac77": {
+    "test": [
+      "Random Background/28/395.jpg"
+    ],
+    "train": [
+      "Random Background/28/394.jpg"
+    ]
+  },
+  "21f8b18ae63f2c8fa13b79909d562227af09a579b4df2c688106353b7c11e37a": {
+    "test": [
+      "Random Background/34/439.jpg"
+    ],
+    "train": [
+      "Random Background/34/440.jpg"
+    ]
+  },
+  "234283d64e90ac46d85fe105238e0e232782131cb069574d15a82f155ac3c54d": {
+    "train": [
+      "Random Background/28/438.jpg"
+    ],
+    "validation": [
+      "Random Background/28/439.jpg"
+    ]
+  },
+  "2449ceb1114175d51c7383995e596d20e13f79e3b3faf286617abf362358f1b1": {
+    "test": [
+      "Random Background/28/191.jpg"
+    ],
+    "train": [
+      "Random Background/28/189.jpg"
+    ]
+  },
+  "24506425c70e4f89eaa5279285f67e932f8392570cc7822d42e73afd8316bc1b": {
+    "test": [
+      "Random Background/28/143.jpg"
+    ],
+    "train": [
+      "Random Background/28/142.jpg"
+    ]
+  },
+  "24fae0e9c15a587e75a0cac32239e7622edc3728e72391e6e30a91fad703b321": {
+    "test": [
+      "Random Background/34/411.jpg"
+    ],
+    "train": [
+      "Random Background/34/413.jpg"
+    ]
+  },
+  "257bbb15e30b4af19ff40a1da9d911a6aa73ec73301ff340e0a2ff1d1d2a7342": {
+    "test": [
+      "Random Background/28/390.jpg"
+    ],
+    "validation": [
+      "Random Background/28/401.jpg"
+    ]
+  },
+  "27cf73d4f986f5e6297feea213e2eb0d047d073a9f29eaacca4dd95aa0a4f0d5": {
+    "train": [
+      "Random Background/26/443.jpg"
+    ],
+    "validation": [
+      "Random Background/26/444.jpg"
+    ]
+  },
+  "28dee942bfc67ef272ef2108ebf0668361d7db28f42166f50e6b6f707b853d82": {
+    "test": [
+      "Random Background/34/82.jpg"
+    ],
+    "train": [
+      "Random Background/34/83.jpg"
+    ]
+  },
+  "28e026ebe06e07e3bb9679f6b81eb7a16908d4823c402bdca60a05cede1805e1": {
+    "train": [
+      "Plain Background/28/411.jpg"
+    ],
+    "validation": [
+      "Plain Background/28/412.jpg"
+    ]
+  },
+  "2905e511bb36d31430152761196ea6a91a42b0b2c804e592c90c367ba7a0faf7": {
+    "test": [
+      "Plain Background/33/857.jpg"
+    ],
+    "train": [
+      "Plain Background/33/856.jpg"
+    ]
+  },
+  "29993e102dff9ac84895127286b97958c8989f30a90a7ac74ef19f8448f85746": {
+    "test": [
+      "Random Background/34/306.jpg"
+    ],
+    "train": [
+      "Random Background/34/305.jpg"
+    ]
+  },
+  "2a6c3d78dabdc1c09c54f4feb39d1d448ae9d26bb58bba80bbf424c1ae93e446": {
+    "test": [
+      "Random Background/28/256.jpg"
+    ],
+    "train": [
+      "Random Background/28/258.jpg"
+    ]
+  },
+  "2d634a2acb4ea5610094f7a09f09c880afc46d997888da9f239ee3007b440fa9": {
+    "train": [
+      "Plain Background/35/140.jpg"
+    ],
+    "validation": [
+      "Plain Background/35/141.jpg"
+    ]
+  },
+  "2e38aae4575854d75a234bb5f90ba0fde86b79ab7444dbd37cc6f58c6d654d5b": {
+    "train": [
+      "Random Background/15/112.jpg"
+    ],
+    "validation": [
+      "Random Background/15/33.jpg"
+    ]
+  },
+  "2fcbb9b96ec30d45adc323d8e810bd70d9359e79afb0f637c9f002106e787af4": {
+    "train": [
+      "Random Background/28/5.jpg"
+    ],
+    "validation": [
+      "Random Background/28/6.jpg"
+    ]
+  },
+  "31309b27dd27ad6d6e6e8c62de974ff4436ea48678eaf01e46c8721b2e4cc52f": {
+    "test": [
+      "Plain Background/28/125.jpg"
+    ],
+    "train": [
+      "Plain Background/28/126.jpg"
+    ]
+  },
+  "321aafb4a5c13d4a89b5c44ce8933c89503648c9639dc30466dede8e481f514d": {
+    "train": [
+      "Plain Background/35/672.jpg"
+    ],
+    "validation": [
+      "Plain Background/35/671.jpg"
+    ]
+  },
+  "32857657392f84f416873e03f5cee46a0ff994d553e0556eb569b4db21bd0de5": {
+    "test": [
+      "Random Background/34/321.jpg"
+    ],
+    "train": [
+      "Random Background/34/320.jpg"
+    ]
+  },
+  "341961cef691f18cd164311f5639dbd8a69c2e44f4156a1345c69b81d02321a3": {
+    "train": [
+      "Random Background/28/372.jpg"
+    ],
+    "validation": [
+      "Random Background/28/373.jpg"
+    ]
+  },
+  "3792dcd54eca6dd5559f3ce06881977ae2eee003e2cce4ba4e855ba3affdd459": {
+    "test": [
+      "Random Background/28/492.jpg"
+    ],
+    "validation": [
+      "Random Background/28/491.jpg"
+    ]
+  },
+  "3b111ed5921fc169b5f579298f4635dd4d78a1a871ab04bbcbb975198aaf7dcd": {
+    "train": [
+      "Plain Background/35/859.jpg"
+    ],
+    "validation": [
+      "Plain Background/35/860.jpg"
+    ]
+  },
+  "3b14af8df048f656099d275650f97bd57fcdce6078b787da91ba41cf744fa006": {
+    "test": [
+      "Random Background/35/247.jpg"
+    ],
+    "train": [
+      "Random Background/35/245.jpg"
+    ]
+  },
+  "3b74ace59c3d4195feb5f7c44819e03a4ed5ed70ff1d0d0e5d9442ce62a0af90": {
+    "test": [
+      "Plain Background/34/573.jpg"
+    ],
+    "train": [
+      "Plain Background/34/574.jpg"
+    ]
+  },
+  "3b93e59ee4b1f4272a57e26506eccdbaaa420ebde7051208b75bd0caadbba801": {
+    "test": [
+      "Random Background/34/45.jpg"
+    ],
+    "train": [
+      "Random Background/34/44.jpg"
+    ]
+  },
+  "3c5603ea1eeea657fe5e772b9909ccb2186e79db917a4a3546f7d5f7ee7980f7": {
+    "test": [
+      "Random Background/28/96.jpg"
+    ],
+    "validation": [
+      "Random Background/28/95.jpg"
+    ]
+  },
+  "3cac260a15811512168286f898eb412d9153992c751c5e8bbb9c77ff0c3aeb2c": {
+    "train": [
+      "Random Background/34/133.jpg"
+    ],
+    "validation": [
+      "Random Background/34/132.jpg"
+    ]
+  },
+  "3d4f0336b627094b0e09adabe588a4cf71d204a37e6495eef3fb0d0f574f8154": {
+    "test": [
+      "Random Background/31/29.jpg"
+    ],
+    "train": [
+      "Random Background/31/30.jpg"
+    ]
+  },
+  "3d8ede7def12b8c19b0c6a996ecaf1029d8b02f27bce124b510cdf419762376b": {
+    "test": [
+      "Random Background/28/11.jpg"
+    ],
+    "train": [
+      "Random Background/28/10.jpg"
+    ]
+  },
+  "3dc299ec4dd56b7bda1be4cf935dee8c1806a09fbe43055d1f2f1a2093ae29c5": {
+    "test": [
+      "Plain Background/33/823.jpg"
+    ],
+    "validation": [
+      "Plain Background/33/822.jpg"
+    ]
+  },
+  "3deb5bf017739831ac85f07f58d13944883c4e52b3fda37a49707ba5a003778a": {
+    "train": [
+      "Plain Background/32/524.jpg"
+    ],
+    "validation": [
+      "Plain Background/32/525.jpg"
+    ]
+  },
+  "3eb3b7ab3cabc2541fc6fec05f3670403c3f8632cd4c359941755184dcc4ef67": {
+    "train": [
+      "Random Background/28/203.jpg"
+    ],
+    "validation": [
+      "Random Background/28/204.jpg"
+    ]
+  },
+  "3fa7a9fe57c0db53509a1b6f825407faf465ad504575fbe8ce6bb67645726dd7": {
+    "train": [
+      "Random Background/33/221.jpg"
+    ],
+    "validation": [
+      "Random Background/33/222.jpg"
+    ]
+  },
+  "403ed32551c469b0819e0617a1ac1d75c98766580dd7aebd3b608e266d667055": {
+    "test": [
+      "Random Background/12/261.jpg"
+    ],
+    "train": [
+      "Plain Background/12/3.jpg"
+    ]
+  },
+  "4196f92156091c30b5fc6ab3179dc6ba7ac331c620eea289e0d9e2e25a2f40d1": {
+    "train": [
+      "Random Background/34/85.jpg"
+    ],
+    "validation": [
+      "Random Background/34/86.jpg"
+    ]
+  },
+  "41ae8aac61fd345c5cc414f0c40f30edfd23b19bf1c4c9dc3d484719386f1f94": {
+    "test": [
+      "Random Background/34/95.jpg"
+    ],
+    "train": [
+      "Random Background/34/94.jpg"
+    ]
+  },
+  "4234bc63a3f9ec2277929e6aab9bd6312d52c19b458a70d9e99d5ad2f05be886": {
+    "test": [
+      "Random Background/30/388.jpg"
+    ],
+    "train": [
+      "Random Background/30/387.jpg"
+    ]
+  },
+  "435e5bfc855d4074132e2ff948fadff422bc521f90730e2301f270b19db5f10d": {
+    "test": [
+      "Random Background/28/443.jpg"
+    ],
+    "validation": [
+      "Random Background/28/444.jpg"
+    ]
+  },
+  "4620e014bbb33d3e23a4f35593dce91001148cacd0c25a9a6aed7b4454ff024e": {
+    "test": [
+      "Plain Background/27/974.jpg"
+    ],
+    "train": [
+      "Plain Background/27/973.jpg"
+    ]
+  },
+  "46281d1792479c38adebe8dcb3ac40699ec5faa7f34d2380656e6debbc283860": {
+    "train": [
+      "Random Background/15/267.jpg"
+    ],
+    "validation": [
+      "Plain Background/15/382.jpg"
+    ]
+  },
+  "46d798d3d7183616273d57da644b4834a10963133af586a6e79c9ef9ea973ffc": {
+    "train": [
+      "Random Background/34/303.jpg"
+    ],
+    "validation": [
+      "Random Background/34/302.jpg"
+    ]
+  },
+  "46f715123d2fc4cd208266d86e0f880dd1e963ff5ec07db555bd4c6d546cd0cd": {
+    "test": [
+      "Random Background/28/368.jpg"
+    ],
+    "train": [
+      "Random Background/28/379.jpg"
+    ]
+  },
+  "4b01ccfac10dacb83b17cd41889b1faaed6140ca714b32e2b6a57f0812e4eb38": {
+    "test": [
+      "Random Background/28/397.jpg"
+    ],
+    "train": [
+      "Random Background/28/396.jpg"
+    ]
+  },
+  "4c7cccf780d029113af856a480481274dd045f27adea8f81ab1f3e7676eef5ed": {
+    "train": [
+      "Plain Background/34/912.jpg"
+    ],
+    "validation": [
+      "Plain Background/34/911.jpg"
+    ]
+  },
+  "4c9b336cbbadaaf4df27a9a2b1dbc05e4768253555995d1e7120f16fe50845e4": {
+    "train": [
+      "Random Background/34/73.jpg"
+    ],
+    "validation": [
+      "Random Background/34/72.jpg"
+    ]
+  },
+  "4f51bd7367ab3cc03ec341210b9f9a0ded1292a369522960092d219113844314": {
+    "train": [
+      "Random Background/34/289.jpg"
+    ],
+    "validation": [
+      "Random Background/34/291.jpg"
+    ]
+  },
+  "4f7675d745d1f098e2734bc6e4bff452644248d86b91054654af8bc251f37e9c": {
+    "train": [
+      "Plain Background/15/728.jpg"
+    ],
+    "validation": [
+      "Random Background/15/456.jpg"
+    ]
+  },
+  "50375fea866b683ea5579ba5e9cd76bc7bb0ab56ec54f9097c6cb6a87f055861": {
+    "test": [
+      "Random Background/28/117.jpg"
+    ],
+    "train": [
+      "Random Background/28/118.jpg"
+    ]
+  },
+  "51de174b250cfcf6a309ac4411dcd60f7368584d1e0107abd8346918cb5395c4": {
+    "test": [
+      "Random Background/28/137.jpg"
+    ],
+    "train": [
+      "Random Background/28/136.jpg"
+    ]
+  },
+  "53b4309d055543e10ddb0fdd7a886440d88b2a38af3d73e988df07479a6c2547": {
+    "train": [
+      "Random Background/28/292.jpg"
+    ],
+    "validation": [
+      "Random Background/28/291.jpg"
+    ]
+  },
+  "5465148677a0c6f27b8b6900017fd02b4cf4416ec05df28a23e44f3d70f1d387": {
+    "train": [
+      "Random Background/34/209.jpg"
+    ],
+    "validation": [
+      "Random Background/34/208.jpg"
+    ]
+  },
+  "54bf3e507cf3fd820c8232e22e4d4f507ceaa5453c7676ee0b062d235415782d": {
+    "test": [
+      "Plain Background/15/737.jpg"
+    ],
+    "validation": [
+      "Random Background/15/467.jpg"
+    ]
+  },
+  "55209e67bf43583b76a8dc06581734b6126895c825d9c61b8df64cdce6c3cf83": {
+    "test": [
+      "Plain Background/28/210.jpg"
+    ],
+    "validation": [
+      "Plain Background/28/211.jpg"
+    ]
+  },
+  "5551b26d443314b61a6d7074a62918ef1d5a7cfa14dc83d85ec2f96d16116b77": {
+    "test": [
+      "Plain Background/31/795.jpg"
+    ],
+    "train": [
+      "Plain Background/31/796.jpg"
+    ]
+  },
+  "566c355b4ab5e14e570e0dbcf1f0b37f9c1c317329d5087bf21f913f7211fe5f": {
+    "test": [
+      "Plain Background/34/248.jpg"
+    ],
+    "train": [
+      "Plain Background/34/249.jpg"
+    ]
+  },
+  "5670a3fd1f199f9319e418991ca3966287a40e93ee9fa8a30689620078ed53f6": {
+    "train": [
+      "Random Background/34/120.jpg"
+    ],
+    "validation": [
+      "Random Background/34/119.jpg"
+    ]
+  },
+  "58eeeb8286e85aedbce8a3d09a341435ff18d5228d30a798efaa74c725e84609": {
+    "train": [
+      "Random Background/34/140.jpg"
+    ],
+    "validation": [
+      "Random Background/34/139.jpg"
+    ]
+  },
+  "5931c5e266d6ac3f7f15315ea5e94f6ebd161b95fe8e8292ce8cbc344c52cfff": {
+    "test": [
+      "Plain Background/30/429.jpg"
+    ],
+    "train": [
+      "Plain Background/30/428.jpg"
+    ]
+  },
+  "5bbeb4d0a1ef32578478f301a5a92aac4fdb839f52cad79676f82d084d620a56": {
+    "train": [
+      "Random Background/32/88.jpg"
+    ],
+    "validation": [
+      "Random Background/32/87.jpg"
+    ]
+  },
+  "5bcc7a2a111d7f4b1b81ca4cf1cb3242b615bfe3afa7c40d11b3a7e13bb21752": {
+    "train": [
+      "Plain Background/15/380.jpg"
+    ],
+    "validation": [
+      "Random Background/15/263.jpg"
+    ]
+  },
+  "5cd4c7f4af7a608918b204533408d672a87cf1473b5b4da54ff862c5010ee0c9": {
+    "train": [
+      "Random Background/28/90.jpg"
+    ],
+    "validation": [
+      "Random Background/28/79.jpg"
+    ]
+  },
+  "5db457ad4bdf34daa5a5271626c5c30b26bd785a941f33f4f6a88b223c10c748": {
+    "test": [
+      "Plain Background/34/660.jpg"
+    ],
+    "train": [
+      "Plain Background/34/659.jpg"
+    ]
+  },
+  "5fa0a06070adef55eb2b6f1136950cbd712479d66b6e47404467d20c39f345a5": {
+    "train": [
+      "Plain Background/31/813.jpg"
+    ],
+    "validation": [
+      "Plain Background/31/812.jpg"
+    ]
+  },
+  "6250c81a9f30af31a5e41cfea9aae74f3f354b26ea37e392b6749ab2949c7fc4": {
+    "train": [
+      "Random Background/34/483.jpg"
+    ],
+    "validation": [
+      "Random Background/34/484.jpg"
+    ]
+  },
+  "6393f849726b651c368269c5f36895d5b5df2484b8d20765ade71aaa4d34c545": {
+    "test": [
+      "Plain Background/35/38.jpg"
+    ],
+    "train": [
+      "Plain Background/35/37.jpg"
+    ]
+  },
+  "643ceb6a7194c91f346c271888df5e813d88f7c5616eb712e0743d7701026a00": {
+    "train": [
+      "Plain Background/27/686.jpg"
+    ],
+    "validation": [
+      "Plain Background/27/687.jpg"
+    ]
+  },
+  "645280c1d35e6ce4a7182bb00e531d0cb9f6c15a098e02d3707086563224eaed": {
+    "test": [
+      "Plain Background/31/504.jpg"
+    ],
+    "train": [
+      "Plain Background/31/503.jpg"
+    ]
+  },
+  "64589ee657d25c58963abd7217233b7818cfa9cdc9f3903e4a0a8bbf2cb1c6dd": {
+    "train": [
+      "Random Background/27/70.jpg"
+    ],
+    "validation": [
+      "Random Background/27/71.jpg"
+    ]
+  },
+  "6465bce557f0e54cb9851c89a6c70bbb00958494ab17c0d0cac76e171dd230a0": {
+    "test": [
+      "Plain Background/32/422.jpg"
+    ],
+    "train": [
+      "Plain Background/32/423.jpg"
+    ]
+  },
+  "6578ef65532221ef5366cad7155ee187919828a63874fd2b08e545b4f22132e4": {
+    "test": [
+      "Random Background/29/77.jpg"
+    ],
+    "train": [
+      "Random Background/29/76.jpg"
+    ]
+  },
+  "66f983ec47ea41289eaba1886f05b47159c5cd90f006037e513d2a1defef2e58": {
+    "train": [
+      "Plain Background/28/651.jpg"
+    ],
+    "validation": [
+      "Plain Background/28/652.jpg"
+    ]
+  },
+  "66fed8459ef8ffb02a1815fcd484f19647844d5beb2a6d88232988df2ea5eef9": {
+    "test": [
+      "Random Background/34/316.jpg"
+    ],
+    "validation": [
+      "Random Background/34/315.jpg"
+    ]
+  },
+  "673bf03ef40045fa9d0b11ec2368848530a0df587ada4b670875db3d8fe82172": {
+    "train": [
+      "Plain Background/15/378.jpg"
+    ],
+    "validation": [
+      "Random Background/15/256.jpg"
+    ]
+  },
+  "674d3346bf10d23937ade0b9f2f9953e1c51a9e91c4277373e16999416153d95": {
+    "train": [
+      "Plain Background/32/217.jpg"
+    ],
+    "validation": [
+      "Plain Background/32/216.jpg"
+    ]
+  },
+  "69ae46cda37a5b6d77851e5b47ff6e06fd361fffdbcbf8c8999b025b4e4f56e7": {
+    "test": [
+      "Random Background/28/428.jpg"
+    ],
+    "validation": [
+      "Random Background/28/427.jpg"
+    ]
+  },
+  "6b2198ab986289ea4a409ab7a38d7117a150b70e46ab4f6d93096e6f227b9a6d": {
+    "test": [
+      "Plain Background/27/905.jpg"
+    ],
+    "train": [
+      "Plain Background/27/904.jpg"
+    ]
+  },
+  "6b91f13fbc62e4ee0f71033ded1fb1ea0c402b9e3385d0d1b71a4042747c154b": {
+    "train": [
+      "Random Background/34/394.jpg"
+    ],
+    "validation": [
+      "Random Background/34/393.jpg"
+    ]
+  },
+  "6bda491c78def8032b6f6782052d431ce2dc5809fe393b9068f41f791c808a9d": {
+    "train": [
+      "Random Background/28/208.jpg"
+    ],
+    "validation": [
+      "Random Background/28/209.jpg"
+    ]
+  },
+  "6ea92c2210569c8565b4b738415297ff9281ce35b4a000efb57694c469bb61ec": {
+    "train": [
+      "Plain Background/30/732.jpg"
+    ],
+    "validation": [
+      "Plain Background/30/733.jpg"
+    ]
+  },
+  "6f2319e68f3b6bce81d17d6aff98eacbfcbc6f5fc6d09f5133836ed2e78ef99a": {
+    "test": [
+      "Random Background/28/167.jpg"
+    ],
+    "train": [
+      "Random Background/28/169.jpg"
+    ]
+  },
+  "6f9e8d8aa5ec7552463b0617f5efe4448ffcc1524beb26a41513d734ce839a67": {
+    "test": [
+      "Random Background/32/297.jpg"
+    ],
+    "train": [
+      "Random Background/32/298.jpg"
+    ]
+  },
+  "715f1010e40375af009649170b7b5f908e8688b165af53353124846e66a2d51f": {
+    "test": [
+      "Random Background/15/435.jpg"
+    ],
+    "train": [
+      "Plain Background/15/576.jpg"
+    ]
+  },
+  "7265c5808ce1d2e0bf5879e10bb77ea810eb6ad9263f398985c63ff82ee3d6ef": {
+    "train": [
+      "Random Background/34/329.jpg"
+    ],
+    "validation": [
+      "Random Background/34/330.jpg"
+    ]
+  },
+  "73a5a00465df9d438d57e6e254b1812e271d4432ee478397d3f3637a5cad9550": {
+    "train": [
+      "Plain Background/33/21.jpg"
+    ],
+    "validation": [
+      "Plain Background/33/22.jpg"
+    ]
+  },
+  "74a879f2a0da0d6d09833bb8922ecfeee9e23496a282ae82e2fc97567a255f30": {
+    "train": [
+      "Random Background/14/105.jpg"
+    ],
+    "validation": [
+      "Random Background/14/104.jpg"
+    ]
+  },
+  "74db46db27acf0657124d85dd3533eaf511c878403dfc506a59fa4479b9129d7": {
+    "test": [
+      "Plain Background/35/758.jpg"
+    ],
+    "train": [
+      "Plain Background/35/757.jpg"
+    ]
+  },
+  "76cbd083585971ba2c52575340570c8e66afb8529072122042fbe4c9756a6286": {
+    "test": [
+      "Random Background/34/13.jpg"
+    ],
+    "train": [
+      "Random Background/34/24.jpg"
+    ]
+  },
+  "77c6fb85c82f37b78c861ce9cad2bbcade457969a75343a9ddd2ffeb479e982c": {
+    "test": [
+      "Random Background/15/432.jpg"
+    ],
+    "validation": [
+      "Plain Background/15/574.jpg"
+    ]
+  },
+  "78eb0b1f07f31799f82b85cfdc9c3483416cbf4a943353c6bb6381e4b6033de4": {
+    "train": [
+      "Plain Background/34/694.jpg"
+    ],
+    "validation": [
+      "Plain Background/34/693.jpg"
+    ]
+  },
+  "79a8d65fc4bba635e0e6bf34a86ade2c06b444ee0897de8b740b912e4852001b": {
+    "test": [
+      "Plain Background/15/571.jpg"
+    ],
+    "validation": [
+      "Random Background/15/429.jpg"
+    ]
+  },
+  "7b0de9cfaefa3c93d876ebcd3fbe95a04dfbefb3c01477cdcdee1be92af95352": {
+    "train": [
+      "Random Background/34/496.jpg"
+    ],
+    "validation": [
+      "Random Background/34/497.jpg"
+    ]
+  },
+  "7b876f22b794e7ac7acc43c8d2e7ae0dcbab5b4b9cf776bdba28ce603b0820bd": {
+    "test": [
+      "Random Background/33/185.jpg"
+    ],
+    "train": [
+      "Random Background/33/184.jpg"
+    ]
+  },
+  "7dff3b2e9cfd209663ac554a7cf419ca8b469c19a9d84582c9b2fba2d7af2887": {
+    "test": [
+      "Random Background/14/115.jpg"
+    ],
+    "train": [
+      "Random Background/14/114.jpg"
+    ]
+  },
+  "7e26247ef4746f67cc36a0d4975ab0aab772cc8caf2b316eeaed0ab16402ffc3": {
+    "train": [
+      "Random Background/28/114.jpg"
+    ],
+    "validation": [
+      "Random Background/28/115.jpg"
+    ]
+  },
+  "7e6e817b0a6ee07cc9a166f1d47266b8327bb1653bcba365417d8af57494d2fd": {
+    "test": [
+      "Plain Background/27/138.jpg"
+    ],
+    "train": [
+      "Plain Background/27/139.jpg"
+    ]
+  },
+  "7ee580a37348211df92f2a4eedc84e4cc760124e9449d7126f19b9716a93cf9a": {
+    "test": [
+      "Random Background/34/428.jpg"
+    ],
+    "train": [
+      "Random Background/34/427.jpg"
+    ]
+  },
+  "804252200aff03cb39b3c67bf9002e8d8535ec604b217ef13b7d6a5f9bea9994": {
+    "test": [
+      "Random Background/35/208.jpg"
+    ],
+    "validation": [
+      "Random Background/35/207.jpg"
+    ]
+  },
+  "82987fe6b83d124046ae3c3ed15de48f6d11730acc395b01885d9dc93ae0287d": {
+    "test": [
+      "Plain Background/32/529.jpg"
+    ],
+    "train": [
+      "Plain Background/32/530.jpg"
+    ]
+  },
+  "83e2a5a7de326851fca760c996d4a68dbc4f6fe62e6af47c06e6545f2366c115": {
+    "test": [
+      "Plain Background/34/655.jpg"
+    ],
+    "train": [
+      "Plain Background/34/654.jpg"
+    ]
+  },
+  "83f2b9b67f8900d57b983a151cc9ffdc226642ed381f43b5fc5fd99f5ca4539b": {
+    "test": [
+      "Random Background/28/156.jpg"
+    ],
+    "train": [
+      "Random Background/28/155.jpg"
+    ]
+  },
+  "8403af5789602e1dbc548d82edcb3b8d382112e0765a9ccc730575f97b4f8550": {
+    "train": [
+      "Random Background/34/201.jpg"
+    ],
+    "validation": [
+      "Random Background/34/190.jpg"
+    ]
+  },
+  "846491bf3a87986d529f6eedbb7108947c69622a3ade4d9a08dd6e7f34140e43": {
+    "test": [
+      "Plain Background/31/371.jpg"
+    ],
+    "train": [
+      "Plain Background/31/372.jpg"
+    ]
+  },
+  "846ce8fde8258ce3856ea75c652cbd749437eff71972d380aee580abb1e3586f": {
+    "train": [
+      "Plain Background/28/143.jpg"
+    ],
+    "validation": [
+      "Plain Background/28/142.jpg"
+    ]
+  },
+  "84785e8c4af681c5211da85acc93abf96aa9515936b210870907f44186ef3d1f": {
+    "test": [
+      "Random Background/32/335.jpg"
+    ],
+    "train": [
+      "Random Background/32/346.jpg"
+    ]
+  },
+  "85a455601b7d5a9f0b5025bf0bc078475b962071f20e9d23f59fbb3a2af88f4e": {
+    "test": [
+      "Plain Background/12/1.jpg"
+    ],
+    "train": [
+      "Random Background/12/15.jpg"
+    ]
+  },
+  "8619def281cf9b28b03d0c7ce3057f8ee930fe7c3c7ad2086ab6d6ee2a937600": {
+    "train": [
+      "Random Background/28/392.jpg"
+    ],
+    "validation": [
+      "Random Background/28/391.jpg"
+    ]
+  },
+  "876da336475a49566abc77d3775f2ea9f89bd39f8e5f90eb295224e5a5575dbb": {
+    "test": [
+      "Plain Background/29/656.jpg"
+    ],
+    "train": [
+      "Plain Background/29/657.jpg"
+    ]
+  },
+  "87a2c22502bce79fbb81949eacc4f31ab361fd549f5c122867d7cad4bb71dfa6": {
+    "train": [
+      "Random Background/28/36.jpg"
+    ],
+    "validation": [
+      "Random Background/28/34.jpg"
+    ]
+  },
+  "8b292154f3098f874c81cf58dc00a8ab96e3888b037bebfcf79a1b1224533209": {
+    "train": [
+      "Random Background/34/35.jpg"
+    ],
+    "validation": [
+      "Random Background/34/46.jpg"
+    ]
+  },
+  "8d83d925fe1b6fc2eca94229f4788379b13d4d7c60bdb2e5d90f1f82c83db658": {
+    "train": [
+      "Random Background/19/444.jpg"
+    ],
+    "validation": [
+      "Random Background/19/443.jpg"
+    ]
+  },
+  "8d91b48425a8d5eb4833cb0e1acf816f554433d3a6c838c5cac172d7572a2465": {
+    "train": [
+      "Random Background/28/273.jpg"
+    ],
+    "validation": [
+      "Random Background/28/274.jpg"
+    ]
+  },
+  "8ea24482a1f18495be6c5e9f928aba07be1467599655900c0db69de8d0df51e0": {
+    "train": [
+      "Random Background/34/244.jpg"
+    ],
+    "validation": [
+      "Random Background/34/243.jpg"
+    ]
+  },
+  "8f1332a824c77eb4b8fa176a14ec3de3cfbd550348ad560fd55bb4033d697c4e": {
+    "test": [
+      "Random Background/34/219.jpg"
+    ],
+    "train": [
+      "Random Background/34/218.jpg"
+    ]
+  },
+  "8f3d0644702e59f474bca85c255291f1cef748d2e53e05f502ce0cb45726a310": {
+    "train": [
+      "Plain Background/31/914.jpg"
+    ],
+    "validation": [
+      "Plain Background/31/915.jpg"
+    ]
+  },
+  "8fc39e3e6adcdd306b0541a67c5b47117707b033b17da1225e470e6c2329e3cf": {
+    "train": [
+      "Random Background/28/57.jpg"
+    ],
+    "validation": [
+      "Random Background/28/46.jpg"
+    ]
+  },
+  "9105b1684918215bbd040b8186540edc36fb056e3af8e5e5dec782b365783640": {
+    "test": [
+      "Random Background/28/261.jpg"
+    ],
+    "validation": [
+      "Random Background/28/262.jpg"
+    ]
+  },
+  "915c4c6bbc634a8216b798ab5e0722382bbf18a5cab865da4350d30780d27686": {
+    "test": [
+      "Random Background/34/78.jpg"
+    ],
+    "train": [
+      "Random Background/34/80.jpg"
+    ]
+  },
+  "9589c40880c1a95fb7cd1599b0b9401a191466e11790c2a5fd1ce1116facc5db": {
+    "test": [
+      "Plain Background/33/724.jpg"
+    ],
+    "train": [
+      "Plain Background/33/725.jpg"
+    ]
+  },
+  "958a7a43d218f030abda8d17443eb867a69beba693ad7e82e87af03d0e0022cd": {
+    "train": [
+      "Random Background/34/53.jpg"
+    ],
+    "validation": [
+      "Random Background/34/54.jpg"
+    ]
+  },
+  "9639f065261cc4a5bc516a5139edf182aed64f52e8179dcef1db92198088ebe8": {
+    "train": [
+      "Random Background/34/167.jpg"
+    ],
+    "validation": [
+      "Random Background/34/166.jpg"
+    ]
+  },
+  "969c372d6c2993a84f7355ea1dcaf866a0b95d1b0c735f7ce1bbe81c4198ef20": {
+    "train": [
+      "Random Background/28/267.jpg"
+    ],
+    "validation": [
+      "Random Background/28/269.jpg"
+    ]
+  },
+  "96c2af343e0dcfea82d8645b3adb61dd3c98211069f6ea2b251ddef10fb5d0ed": {
+    "train": [
+      "Random Background/34/403.jpg"
+    ],
+    "validation": [
+      "Random Background/34/404.jpg"
+    ]
+  },
+  "97671eca2f9b31b5df354e8155fc6f105329c376050ba5b1d303c2f1dac01cd6": {
+    "test": [
+      "Plain Background/33/5.jpg"
+    ],
+    "train": [
+      "Plain Background/33/4.jpg"
+    ]
+  },
+  "97e1bd650181d9fabfaaf02780fdfd081d352d5a68700a13b1276b56f96f83f4": {
+    "test": [
+      "Random Background/29/413.jpg"
+    ],
+    "train": [
+      "Random Background/29/414.jpg"
+    ]
+  },
+  "9839110ecd050a7f966ce952ab0d988edd848ddeacb114ec238283c6fcaa57f5": {
+    "test": [
+      "Plain Background/30/240.jpg"
+    ],
+    "train": [
+      "Plain Background/30/239.jpg"
+    ]
+  },
+  "988f631f928bde08964a57445c916984b4839229fae2295da2887d9b48454a30": {
+    "train": [
+      "Random Background/14/110.jpg"
+    ],
+    "validation": [
+      "Random Background/14/111.jpg"
+    ]
+  },
+  "991bbf4ba3ef9c6786e21d964ef0398bde52b6c84747cf9ba30dfb8ecf71a45c": {
+    "train": [
+      "Plain Background/35/843.jpg"
+    ],
+    "validation": [
+      "Plain Background/35/842.jpg"
+    ]
+  },
+  "99b8d67f475be831af84a10a452610944e3f5836f1234f532fac6e404316ab8a": {
+    "train": [
+      "Plain Background/34/146.jpg"
+    ],
+    "validation": [
+      "Plain Background/34/145.jpg"
+    ]
+  },
+  "9a83b185a67734271f0d229c5769d55b5dbe29163ad68c85fff29a34026ebc9f": {
+    "train": [
+      "Random Background/34/499.jpg"
+    ],
+    "validation": [
+      "Random Background/34/3.jpg"
+    ]
+  },
+  "9bcebb3a808bf37e58e5ab2d977fae04cd296841f8cfe48091df3de5d0f0850b": {
+    "train": [
+      "Random Background/28/469.jpg"
+    ],
+    "validation": [
+      "Random Background/28/470.jpg"
+    ]
+  },
+  "9cc9aac018b82b0315b5ec882db7d23f88153d9530fb04374c9f5c33987532b4": {
+    "test": [
+      "Random Background/14/126.jpg"
+    ],
+    "train": [
+      "Random Background/14/125.jpg"
+    ]
+  },
+  "9d07a96c20834dc9c2436ec5bc51b5e0d69f948fd86647b9e02d62f80b7c16d2": {
+    "test": [
+      "Random Background/28/457.jpg"
+    ],
+    "validation": [
+      "Random Background/28/458.jpg"
+    ]
+  },
+  "9d76a65d8bc6e2721d8c041f51a6228640e1be98affe15a68a30f7ee25fe27de": {
+    "train": [
+      "Random Background/31/23.jpg"
+    ],
+    "validation": [
+      "Random Background/31/25.jpg"
+    ]
+  },
+  "9e3fb8318131b9226818bb970e8c1307cca61006cc6bf9259642e37c31f5446d": {
+    "train": [
+      "Random Background/28/411.jpg"
+    ],
+    "validation": [
+      "Random Background/28/413.jpg"
+    ]
+  },
+  "9e61251860b2933350b36a37701cf3964eb2a6a4021a7f5029d129f7aaca3ab7": {
+    "test": [
+      "Random Background/28/113.jpg"
+    ],
+    "validation": [
+      "Random Background/28/124.jpg"
+    ]
+  },
+  "9e823ecdd88fc1a583588f51d97b3e191532ebea2cc0ede455de8c7749414964": {
+    "train": [
+      "Plain Background/34/453.jpg"
+    ],
+    "validation": [
+      "Plain Background/34/454.jpg"
+    ]
+  },
+  "a029fc84a01bcfa77a212f27b5bc4a64724e022ce5bf7fd3488e55b6113cc0f7": {
+    "train": [
+      "Plain Background/28/754.jpg"
+    ],
+    "validation": [
+      "Plain Background/28/755.jpg"
+    ]
+  },
+  "a1354ef8bd63b8ce62ac161a39433aeb36641b60f69456f49e456eefbf25be5c": {
+    "test": [
+      "Random Background/34/33.jpg"
+    ],
+    "train": [
+      "Random Background/34/32.jpg"
+    ]
+  },
+  "a2562c54bf816b6de12a668b8dbfb9e41604dd52c674d4d25aba394a8baf5895": {
+    "train": [
+      "Random Background/34/23.jpg"
+    ],
+    "validation": [
+      "Random Background/34/22.jpg"
+    ]
+  },
+  "a385e165b442a6e8fe8434e9b8c7f5a554b10c198532b5fa933c5ecf0d87a9a9": {
+    "train": [
+      "Plain Background/35/3.jpg"
+    ],
+    "validation": [
+      "Plain Background/35/4.jpg"
+    ]
+  },
+  "a552c6b74eacadd222e8910ec41eda886343a5b51a7c8cbeded6910ca09b4495": {
+    "test": [
+      "Random Background/30/260.jpg"
+    ],
+    "train": [
+      "Random Background/30/261.jpg"
+    ]
+  },
+  "a6ff5e9c4559308c1fdac8eb7be67b393100e7072ab6433686c2b66c2249795a": {
+    "test": [
+      "Plain Background/34/998.jpg"
+    ],
+    "train": [
+      "Plain Background/34/997.jpg"
+    ]
+  },
+  "a79303d964217b38acd60bc5f4264778eb124b9de7c5b1a4876bdd73354ae428": {
+    "test": [
+      "Plain Background/35/106.jpg"
+    ],
+    "train": [
+      "Plain Background/35/107.jpg"
+    ]
+  },
+  "a8cb9bfbb7e23830244549118a8c54c49d8a63174f44ab32f17d8d5b7164f200": {
+    "test": [
+      "Plain Background/34/895.jpg"
+    ],
+    "train": [
+      "Plain Background/34/894.jpg"
+    ]
+  },
+  "a958404bfc2681d98c932be8d25a7fea30d8c2e1aba3372675f1d54473c08795": {
+    "train": [
+      "Random Background/15/30.jpg"
+    ],
+    "validation": [
+      "Plain Background/15/199.jpg"
+    ]
+  },
+  "aa930be594e34d62a088031bf297ec393a963d01041f16b2260058386c67742b": {
+    "test": [
+      "Random Background/28/300.jpg"
+    ],
+    "train": [
+      "Random Background/28/299.jpg"
+    ]
+  },
+  "ab024086f85fa8bf320228e5d78d9feaaca5bca8a5515d80d00cb24c26f3afc1": {
+    "test": [
+      "Random Background/28/477.jpg"
+    ],
+    "train": [
+      "Random Background/28/479.jpg"
+    ]
+  },
+  "acd62518d42549c7e4131a585cfd8a41862a6bf1710b79797401a341f0029037": {
+    "test": [
+      "Random Background/34/470.jpg"
+    ],
+    "train": [
+      "Random Background/34/471.jpg"
+    ]
+  },
+  "ada18660cee7cb0c048c2516c1dba977a078301686c95b8134a2082866f4910a": {
+    "test": [
+      "Random Background/28/212.jpg"
+    ],
+    "validation": [
+      "Random Background/28/224.jpg"
+    ]
+  },
+  "adaa727a8f39575cee50878640bb474049d5a76068cbe632bb3e0aebe0e81edc": {
+    "test": [
+      "Plain Background/30/766.jpg"
+    ],
+    "train": [
+      "Plain Background/30/767.jpg"
+    ]
+  },
+  "adebc53507359ff227cd93fa29607d1330f415ff53db35ee194646a62504de8f": {
+    "train": [
+      "Random Background/28/140.jpg"
+    ],
+    "validation": [
+      "Random Background/28/139.jpg"
+    ]
+  },
+  "af0a33d97bc51413b912113d71e0d592b65fb368811a7aacfabb47245097d43b": {
+    "train": [
+      "Plain Background/27/276.jpg"
+    ],
+    "validation": [
+      "Plain Background/27/275.jpg"
+    ]
+  },
+  "b18dfbd5d6692378bb8560ec9f2b46668aac837064f2f1ec63d995729a87da56": {
+    "test": [
+      "Random Background/34/421.jpg"
+    ],
+    "train": [
+      "Random Background/34/420.jpg"
+    ]
+  },
+  "b2ca20ebc3a5527a4ecae34c6e43c5f49c731baf672f44e6526eba71869e54fa": {
+    "train": [
+      "Random Background/12/138.jpg"
+    ],
+    "validation": [
+      "Plain Background/12/2.jpg"
+    ]
+  },
+  "b5010fa63fee6c8f2760f7ff1f9e9a140318ab0f6622d76dba499f93f34b8dcb": {
+    "test": [
+      "Random Background/34/324.jpg"
+    ],
+    "train": [
+      "Random Background/34/322.jpg"
+    ]
+  },
+  "b5739c704398cf8be5ef22cdb789e849f5210ba4a6205571c92d3769da51d448": {
+    "test": [
+      "Random Background/15/57.jpg"
+    ],
+    "train": [
+      "Random Background/15/46.jpg"
+    ]
+  },
+  "b669dcbcd7cce36619b532920013874593005d7d72e250b93fd4e7bfbeb239a1": {
+    "test": [
+      "Random Background/32/184.jpg"
+    ],
+    "train": [
+      "Random Background/32/183.jpg"
+    ]
+  },
+  "b6f6f31dec96c8783b814eed91be29dd9f6734c5797661ac5fe7849379c73fbf": {
+    "train": [
+      "Plain Background/35/535.jpg"
+    ],
+    "validation": [
+      "Plain Background/35/534.jpg"
+    ]
+  },
+  "b740c32d865316faed19fa1c70c3d863939f321b31a821d33b1db391ddf9cad8": {
+    "train": [
+      "Random Background/34/131.jpg"
+    ],
+    "validation": [
+      "Random Background/34/130.jpg"
+    ]
+  },
+  "b75025f1962777b2f5fe6482fa6f7c899daa7af81223443471e2c45266cf536f": {
+    "test": [
+      "Random Background/28/325.jpg"
+    ],
+    "train": [
+      "Random Background/28/326.jpg"
+    ]
+  },
+  "b76c9713f64fb56841228984cca199a99219b1a2c543ca83b06dcc773256d834": {
+    "train": [
+      "Random Background/28/217.jpg"
+    ],
+    "validation": [
+      "Random Background/28/218.jpg"
+    ]
+  },
+  "b7c8ac424ea723d7773c39f8c4cf92d0f1b96605cfc221a7dd888ebed25bb034": {
+    "train": [
+      "Random Background/15/19.jpg"
+    ],
+    "validation": [
+      "Plain Background/15/194.jpg"
+    ]
+  },
+  "b9a40ca85b1c9a4fb45a21b84c8023ea85d22107e0a22052c769d4851859ca1c": {
+    "test": [
+      "Plain Background/32/354.jpg"
+    ],
+    "train": [
+      "Plain Background/32/353.jpg"
+    ]
+  },
+  "ba8d71daf858a95c53a2a94b15444ac86bf5242aabffc87a0bf9f183ceedfac8": {
+    "test": [
+      "Plain Background/35/227.jpg"
+    ],
+    "train": [
+      "Plain Background/35/226.jpg"
+    ]
+  },
+  "bb2b75adb0413af97c652345a70f21e6567d207c9eca48380310356abc49b1e3": {
+    "test": [
+      "Random Background/31/452.jpg"
+    ],
+    "validation": [
+      "Random Background/31/451.jpg"
+    ]
+  },
+  "bb462a5a990ea707b52e49c88b9342a985a2e9292a1e6759da0a9caa29742b70": {
+    "test": [
+      "Random Background/34/211.jpg"
+    ],
+    "train": [
+      "Random Background/34/213.jpg"
+    ]
+  },
+  "bbd0c077e8e11d912d0b8101c7675d159c2b0959836bae38ed0a577cc6245ce6": {
+    "test": [
+      "Random Background/28/463.jpg"
+    ],
+    "train": [
+      "Random Background/28/462.jpg"
+    ]
+  },
+  "bc10797b9f548e52adadd01236b1130618b3c59d335433a6cb6d73989ea134b8": {
+    "train": [
+      "Random Background/28/387.jpg"
+    ],
+    "validation": [
+      "Random Background/28/388.jpg"
+    ]
+  },
+  "bdf5026279ce4f7eda4ff92acc1d65e0811645039df175830a3e66ac7ed6d832": {
+    "train": [
+      "Random Background/28/316.jpg"
+    ],
+    "validation": [
+      "Random Background/28/315.jpg"
+    ]
+  },
+  "be5a66c95174781f02a6d8b046a736752d3a09baf71bf77e16ab14f132c08263": {
+    "train": [
+      "Random Background/28/73.jpg"
+    ],
+    "validation": [
+      "Random Background/28/74.jpg"
+    ]
+  },
+  "beb3a93769eb0dd37255e1ad7ba6d8286a9036831f08d4a326c8ec75e1af443d": {
+    "test": [
+      "Plain Background/33/621.jpg"
+    ],
+    "train": [
+      "Plain Background/33/622.jpg"
+    ]
+  },
+  "befa21335b5c1c65f78b5c01fa68381da72f9d0efe4dd8d2336b2d80a506be57": {
+    "test": [
+      "Random Background/34/425.jpg"
+    ],
+    "train": [
+      "Random Background/34/424.jpg"
+    ]
+  },
+  "bf058641ebf7c6fe98dcc9f9a3026c7bb5628c85b4fda5b9943d2a87d5f1d245": {
+    "test": [
+      "Random Background/28/487.jpg"
+    ],
+    "validation": [
+      "Random Background/28/488.jpg"
+    ]
+  },
+  "bf7215fd6e7aef149c0447c15743973bbd088feaa8c4b62271273aa8d89f93de": {
+    "train": [
+      "Random Background/28/20.jpg",
+      "Random Background/28/22.jpg"
+    ],
+    "validation": [
+      "Random Background/28/21.jpg"
+    ]
+  },
+  "bfbfd37cb08c54ae6c9d65db79259f7e6ac5e2d01eb0e0ec0b6e38200e90174d": {
+    "test": [
+      "Random Background/35/131.jpg"
+    ],
+    "train": [
+      "Random Background/35/132.jpg"
+    ]
+  },
+  "bfea3bdaba7c3d8129ae2b91ed9a78a44dc69daddd073f864698be69a1973cf1": {
+    "test": [
+      "Random Background/33/426.jpg"
+    ],
+    "train": [
+      "Random Background/33/427.jpg"
+    ]
+  },
+  "c0c0064ca035291173f26526cac30c3f2c13791545b2d5aec433fced2f004492": {
+    "test": [
+      "Random Background/34/195.jpg"
+    ],
+    "validation": [
+      "Random Background/34/196.jpg"
+    ]
+  },
+  "c0fdf3e00700481b9a04f5ebaf7cbccc8fc71edc9dcc5692a41b7dc553d0e094": {
+    "test": [
+      "Random Background/34/147.jpg"
+    ],
+    "validation": [
+      "Random Background/34/145.jpg"
+    ]
+  },
+  "c1f3514663d4a1056086311133e0758d7fa2bf2362ef2ff23ce7d283203ce55c": {
+    "test": [
+      "Random Background/34/206.jpg"
+    ],
+    "train": [
+      "Random Background/34/205.jpg"
+    ]
+  },
+  "c25dd687dd10fa3dc6a11e18d4fbb08eba79d0a5eea3fab48397d8a8203900e4": {
+    "test": [
+      "Plain Background/34/557.jpg"
+    ],
+    "validation": [
+      "Plain Background/34/556.jpg"
+    ]
+  },
+  "c3a88e0924a8088842bdd937c34a69c6933c08da82753f7ad5cce873d430a6a3": {
+    "train": [
+      "Random Background/28/321.jpg"
+    ],
+    "validation": [
+      "Random Background/28/322.jpg"
+    ]
+  },
+  "c4cb0559dfd73d410c5909b77587980d8c2b9ad62ce02207ac237bd3aad8ebc1": {
+    "test": [
+      "Random Background/28/472.jpg"
+    ],
+    "validation": [
+      "Random Background/28/473.jpg"
+    ]
+  },
+  "c4f7c017834dd8f29db3183780c699ac956b82700b50f28247b5f93a7fafef5a": {
+    "train": [
+      "Plain Background/28/943.jpg"
+    ],
+    "validation": [
+      "Plain Background/28/942.jpg"
+    ]
+  },
+  "c62a082f00d3faa2aedc1da0a9075dd19f954b7a53efe53279b269dbff33dc72": {
+    "train": [
+      "Plain Background/35/414.jpg"
+    ],
+    "validation": [
+      "Plain Background/35/415.jpg"
+    ]
+  },
+  "c715869e0521f16e01fa863a737ad4ddab660938e47f70c4551615a953525f6e": {
+    "train": [
+      "Random Background/34/340.jpg"
+    ],
+    "validation": [
+      "Random Background/34/341.jpg"
+    ]
+  },
+  "c7a3e6dd2201250dee2f5350e5253566d4824714b6c2212b0b8fd67ba44f976c": {
+    "test": [
+      "Plain Background/34/791.jpg"
+    ],
+    "train": [
+      "Plain Background/34/792.jpg"
+    ]
+  },
+  "c894943eb72c12beb512888149a8c4e90161cbe48024aab710901ff4d3b61b8f": {
+    "train": [
+      "Plain Background/31/589.jpg"
+    ],
+    "validation": [
+      "Plain Background/31/590.jpg"
+    ]
+  },
+  "c8b7350b12db0b2414cac2cf43ad6e0f0463c70684f869072ff91df906417e91": {
+    "test": [
+      "Plain Background/33/515.jpg"
+    ],
+    "train": [
+      "Plain Background/33/514.jpg"
+    ]
+  },
+  "ca0896c4df054266d1006dcfa506bf96d2f75f4147689dd272ddd5b04c5afa5b": {
+    "test": [
+      "Random Background/35/94.jpg"
+    ],
+    "validation": [
+      "Random Background/35/93.jpg"
+    ]
+  },
+  "ca5c4829ca55e5433f3a5efe7b80a3668834008558afd666ff502ccd1373f422": {
+    "test": [
+      "Random Background/34/203.jpg"
+    ],
+    "train": [
+      "Random Background/34/202.jpg"
+    ]
+  },
+  "ca90e48ab2541c28f177b4da983e3657fbe411995d267f405af7a9d50add6aaa": {
+    "test": [
+      "Random Background/34/385.jpg"
+    ],
+    "train": [
+      "Random Background/34/384.jpg"
+    ]
+  },
+  "cab723708eb5eed4be19cab5b050741d025652e4a7707c733ea9fe653e3a9573": {
+    "train": [
+      "Plain Background/30/956.jpg"
+    ],
+    "validation": [
+      "Plain Background/30/955.jpg"
+    ]
+  },
+  "cc038a2de91393f50aa7ede493c3b1c26a703d03f9a665076029701043b22166": {
+    "train": [
+      "Plain Background/28/227.jpg"
+    ],
+    "validation": [
+      "Plain Background/28/228.jpg"
+    ]
+  },
+  "cd074ce3941ff57bc2efdf18ba607f186e33622bb626a2866f601a995a53d968": {
+    "test": [
+      "Random Background/29/395.jpg"
+    ],
+    "train": [
+      "Random Background/29/394.jpg"
+    ]
+  },
+  "cdb9660593674885c8bd389b7a06113cb50e81144c0f130f054aea37df164794": {
+    "train": [
+      "Plain Background/33/194.jpg"
+    ],
+    "validation": [
+      "Plain Background/33/193.jpg"
+    ]
+  },
+  "cdbfc7c05887b1267f1a16939ff2d0d472a852afc26bcf95b874460ce084d14f": {
+    "train": [
+      "Plain Background/28/40.jpg"
+    ],
+    "validation": [
+      "Plain Background/28/39.jpg"
+    ]
+  },
+  "cdf6fa8b360a222f8872c82162a3f801aadc08eb600bde2ee2b7954cc3699f43": {
+    "test": [
+      "Random Background/28/26.jpg"
+    ],
+    "train": [
+      "Random Background/28/27.jpg"
+    ]
+  },
+  "ce7ee05338c1da0e9e478cb51bcb75b071c0cb901cf608ae5b7c5539eaf09716": {
+    "test": [
+      "Plain Background/33/296.jpg"
+    ],
+    "train": [
+      "Plain Background/33/297.jpg"
+    ]
+  },
+  "cec8136735a0e4b35a92d9b2ce9851a849036bd58830005f8804db754eeb7f7d": {
+    "train": [
+      "Random Background/28/235.jpg"
+    ],
+    "validation": [
+      "Random Background/28/246.jpg"
+    ]
+  },
+  "cf39857c3a03d4993668a747ca469b22b698100e0cb14c98a8ae7e7dd75def64": {
+    "train": [
+      "Plain Background/35/655.jpg"
+    ],
+    "validation": [
+      "Plain Background/35/654.jpg"
+    ]
+  },
+  "d060bd9893adbe79c6ce6246d1d1a7110cd21f45ec14877d12f75089358cf70d": {
+    "train": [
+      "Random Background/34/216.jpg"
+    ],
+    "validation": [
+      "Random Background/34/215.jpg"
+    ]
+  },
+  "d111f8a21f8c883d388931b7d7240abd6506286c461d856c2b97e23216ec86ca": {
+    "train": [
+      "Plain Background/28/342.jpg"
+    ],
+    "validation": [
+      "Plain Background/28/343.jpg"
+    ]
+  },
+  "d2122f2aebe4bd282da513e0b33062bde0a1b3e379f71562549e71c32d1b08ef": {
+    "train": [
+      "Random Background/28/63.jpg"
+    ],
+    "validation": [
+      "Random Background/28/62.jpg"
+    ]
+  },
+  "d3190ef9cf99762b72690ef52694c488ece263000752ccf8ea09490106323d3b": {
+    "test": [
+      "Plain Background/30/852.jpg"
+    ],
+    "train": [
+      "Plain Background/30/853.jpg"
+    ]
+  },
+  "d4a8a5cb0b67174fdc65ce26cdb10d5f389abde5a2f393a8f449114274c89ab2": {
+    "test": [
+      "Random Background/28/310.jpg"
+    ],
+    "train": [
+      "Random Background/28/309.jpg"
+    ]
+  },
+  "d575c83d48cdef9973d54145696a042032225d4bc477370f0da2322c8c688ea7": {
+    "train": [
+      "Random Background/28/366.jpg"
+    ],
+    "validation": [
+      "Random Background/28/365.jpg"
+    ]
+  },
+  "d64b0ab450b347baa7f8a60a931d57c0643edfd5428a6f3b4311c43f66e8b5cd": {
+    "test": [
+      "Random Background/28/164.jpg"
+    ],
+    "train": [
+      "Random Background/28/165.jpg"
+    ]
+  },
+  "d6e11afc73302ae3bec8a940c3cae3a2d40b73305c91fc7b70f3bb0d13f809f7": {
+    "test": [
+      "Random Background/34/416.jpg"
+    ],
+    "train": [
+      "Random Background/34/415.jpg"
+    ]
+  },
+  "d83ac5d0e4a7bdf89594bb722c7d5f42fa16b4083eb0f68aca4778158ff07c78": {
+    "train": [
+      "Random Background/30/369.jpg"
+    ],
+    "validation": [
+      "Random Background/30/370.jpg"
+    ]
+  },
+  "daa870eabc031a8c901de20b30a337aaecab7c5195eaf99146adebe7904117a0": {
+    "test": [
+      "Random Background/15/464.jpg"
+    ],
+    "train": [
+      "Plain Background/15/733.jpg"
+    ]
+  },
+  "db0c99a5e20632342f36907051d386d9f39cf249b65009fcf7a1856c844c398f": {
+    "test": [
+      "Random Background/34/451.jpg"
+    ],
+    "train": [
+      "Random Background/34/452.jpg"
+    ]
+  },
+  "dba7db345db76951b18ce886d7e9a049302895508dfebac8bcdf8c9a76d7bbff": {
+    "train": [
+      "Random Background/34/365.jpg"
+    ],
+    "validation": [
+      "Random Background/34/364.jpg"
+    ]
+  },
+  "ddd55c36da858aa1631372b47eb761b4459af0ccab4a09ebc0681fced08a4b28": {
+    "train": [
+      "Random Background/34/300.jpg"
+    ],
+    "validation": [
+      "Random Background/34/299.jpg"
+    ]
+  },
+  "de070399e3d90adf6da87d4cc924c8035278392b8f4ebd92347bf2709af08c17": {
+    "train": [
+      "Plain Background/32/969.jpg"
+    ],
+    "validation": [
+      "Plain Background/32/970.jpg"
+    ]
+  },
+  "debf03d909cd58a483eb270be26cc8f3a57870cbe0f1fadea7a7707b4929472a": {
+    "test": [
+      "Plain Background/27/242.jpg"
+    ],
+    "train": [
+      "Plain Background/27/241.jpg"
+    ]
+  },
+  "dffc2fc4460d72f4f7af7301ad4c8b3b171b3f16338ae760da7014d2e7b87fe3": {
+    "train": [
+      "Random Background/34/290.jpg"
+    ],
+    "validation": [
+      "Random Background/34/279.jpg"
+    ]
+  },
+  "e0712ee12c16a5f3ed8b05b9255bdfdbaff72064d3ecd37ca7cf797fe33267bf": {
+    "train": [
+      "Plain Background/35/564.jpg"
+    ],
+    "validation": [
+      "Plain Background/35/563.jpg"
+    ]
+  },
+  "e1045f23c2545250598f6156315d506ca73a310566c7e87c56ab49021a7caa7c": {
+    "train": [
+      "Random Background/28/453.jpg"
+    ],
+    "validation": [
+      "Random Background/28/454.jpg"
+    ]
+  },
+  "e17d196d12b6fcb148aa0fd644b9b8ee7a63f20340c925761b82afa9902835c9": {
+    "test": [
+      "Random Background/28/441.jpg"
+    ],
+    "train": [
+      "Random Background/28/442.jpg"
+    ]
+  },
+  "e259abef88ccfcaeea058d0353689b23d13abd1d5a84cd87df6aaad1d26a9b97": {
+    "test": [
+      "Random Background/28/104.jpg"
+    ],
+    "validation": [
+      "Random Background/28/105.jpg"
+    ]
+  },
+  "e26f89444478b7f1b296c25d31aa7c8e71463bfda40d25c8106e37f7f7c400c6": {
+    "test": [
+      "Plain Background/15/383.jpg"
+    ],
+    "train": [
+      "Random Background/15/270.jpg"
+    ]
+  },
+  "e321d3605e986a9fbe60d479bae91b6ab30db5186eac433e9a7d7172b74b443d": {
+    "train": [
+      "Plain Background/33/519.jpg"
+    ],
+    "validation": [
+      "Plain Background/33/520.jpg"
+    ]
+  },
+  "e539c12691fd6c96fc1aabf2b2ed3a767c341f936271e3185271f303b6ab9597": {
+    "train": [
+      "Random Background/27/221.jpg"
+    ],
+    "validation": [
+      "Random Background/27/222.jpg"
+    ]
+  },
+  "e7589d6f2d285b4e71106398f3e8d5295ae42061346cebb02cb0e19b941e3046": {
+    "train": [
+      "Plain Background/29/570.jpg"
+    ],
+    "validation": [
+      "Plain Background/29/571.jpg"
+    ]
+  },
+  "e877f2550e52def1de1f728b3f5ee0e85e24c1168cc8e5cf854361193527df19": {
+    "train": [
+      "Random Background/28/407.jpg"
+    ],
+    "validation": [
+      "Random Background/28/406.jpg"
+    ]
+  },
+  "e98a49f980203b45ec6038852370ca1ba49bc9c1d805be411b006b502f794822": {
+    "test": [
+      "Plain Background/15/198.jpg"
+    ],
+    "train": [
+      "Random Background/15/28.jpg"
+    ]
+  },
+  "ead96a62fe2c6f1e2d45dd3b9e8c25f93c5334aa28f35627657a5ce89bdc9c07": {
+    "train": [
+      "Random Background/34/489.jpg"
+    ],
+    "validation": [
+      "Random Background/34/478.jpg"
+    ]
+  },
+  "eaed05f30bd200c8f1f715f9844f7cf357a2cff0018c9b89db14fc08a62caebf": {
+    "test": [
+      "Plain Background/30/972.jpg"
+    ],
+    "train": [
+      "Plain Background/30/973.jpg"
+    ]
+  },
+  "eb0a15c1c9d0f7376521337ce8643d7040858add4491128e287b09d4e0ea9eb1": {
+    "train": [
+      "Random Background/28/159.jpg"
+    ],
+    "validation": [
+      "Random Background/28/160.jpg"
+    ]
+  },
+  "ebe01c1e035e0a6b4c0fb157d25da8794878d04f328644928d5b7462c969a3a6": {
+    "test": [
+      "Plain Background/34/141.jpg"
+    ],
+    "train": [
+      "Plain Background/34/140.jpg"
+    ]
+  },
+  "f0af5fb9aa7fdc27feae5f57a655dc2efca4c91ae1c6e1c1026e7b834077c812": {
+    "test": [
+      "Random Background/34/358.jpg"
+    ],
+    "train": [
+      "Random Background/34/359.jpg"
+    ]
+  },
+  "f10e186fdd7b1673a988ab5d4781e0975d3a10ba6aa36c4e0e9ff2ed78984ec3": {
+    "test": [
+      "Plain Background/27/70.jpg"
+    ],
+    "validation": [
+      "Plain Background/27/69.jpg"
+    ]
+  },
+  "f1cd1514038c19dadbb17ef53874c6273773674bee848d0039ca839b7ab6fc36": {
+    "train": [
+      "Plain Background/12/4.jpg"
+    ],
+    "validation": [
+      "Random Background/12/384.jpg"
+    ]
+  },
+  "f23eaaad0a08a0efb1d1f847d3ee0992151305b79c86b471dc0856a941fe23e5": {
+    "train": [
+      "Random Background/28/354.jpg"
+    ],
+    "validation": [
+      "Random Background/28/353.jpg"
+    ]
+  },
+  "f29d3f47208a747ef90cf249cff1d864b0c4d647fdeb8920efe92944e07e912b": {
+    "test": [
+      "Random Background/34/38.jpg"
+    ],
+    "train": [
+      "Random Background/34/39.jpg"
+    ]
+  },
+  "f37224199da0dcd40701f4482472a3c1e3b617697f2f0c1b625109d903328527": {
+    "train": [
+      "Random Background/34/49.jpg"
+    ],
+    "validation": [
+      "Random Background/34/48.jpg"
+    ]
+  },
+  "f409c8f3d0224416f98b25d089c459a8ba22f3da7ffa5450aca6f93cd124a4a5": {
+    "train": [
+      "Random Background/30/407.jpg"
+    ],
+    "validation": [
+      "Random Background/30/406.jpg"
+    ]
+  },
+  "f5b626d21833f246574875148c64799d140b29f56c709a128d01f14bbc10b63c": {
+    "test": [
+      "Random Background/15/265.jpg"
+    ],
+    "train": [
+      "Plain Background/15/381.jpg"
+    ]
+  },
+  "f5dfc0b5b0139ebedae353f83aab16088bde2c7b4f13063b90c6f2c092ec9846": {
+    "train": [
+      "Plain Background/31/63.jpg"
+    ],
+    "validation": [
+      "Plain Background/31/64.jpg"
+    ]
+  },
+  "f64112d56805ced0c1538afca3b658a03a15d7a7147c569a8e0a6156a843fa5c": {
+    "train": [
+      "Random Background/34/148.jpg"
+    ],
+    "validation": [
+      "Random Background/34/149.jpg"
+    ]
+  },
+  "f7408a735129055fee951f76115f72d404e56eb8a3debb38c40095fda52b7655": {
+    "test": [
+      "Random Background/28/431.jpg"
+    ],
+    "train": [
+      "Random Background/28/430.jpg"
+    ]
+  },
+  "f781693a124c827556cf6196538a0738346dfa5ab00e99e4344627c56b2c6c42": {
+    "test": [
+      "Plain Background/33/959.jpg"
+    ],
+    "train": [
+      "Plain Background/33/960.jpg"
+    ]
+  },
+  "f87c5a1f7dc855aa168c859994905132e2c96142fc2a91eb30fc2c9c9d9e476e": {
+    "train": [
+      "Random Background/27/184.jpg"
+    ],
+    "validation": [
+      "Random Background/27/185.jpg"
+    ]
+  },
+  "f960232c3175009485e1d1a3715854d9f71c22c644023cbd39674fe53e95d2ab": {
+    "test": [
+      "Random Background/28/415.jpg"
+    ],
+    "train": [
+      "Random Background/28/416.jpg"
+    ]
+  },
+  "f9b508daec4dd4253ac946ce0cfca6928e3cc6a7545e136576e49e5bec863a48": {
+    "test": [
+      "Random Background/30/147.jpg"
+    ],
+    "train": [
+      "Random Background/30/145.jpg"
+    ]
+  },
+  "fb8af5595568b1fc3b0a1d88ce7ec721fec818dfaf211d050da91833e71c745a": {
+    "test": [
+      "Random Background/28/335.jpg"
+    ],
+    "validation": [
+      "Random Background/28/346.jpg"
+    ]
+  },
+  "fbdc3b906820abc32a39f06b900b6e093e0dcca8df5c441d552e5c66de8c3a94": {
+    "test": [
+      "Plain Background/32/438.jpg"
+    ],
+    "train": [
+      "Plain Background/32/439.jpg"
+    ]
+  },
+  "fc0173cca6293b290c4104f1ffac8915c83e2ebf89e36ebe2768ae72f3c93db2": {
+    "test": [
+      "Plain Background/29/232.jpg"
+    ],
+    "validation": [
+      "Plain Background/29/233.jpg"
+    ]
+  },
+  "fddd1d51d87c54ce3e5f1c7aac3b9098c7470d4eb573b52b6465a0975e66745d": {
+    "test": [
+      "Random Background/34/79.jpg"
+    ],
+    "train": [
+      "Random Background/34/90.jpg"
+    ]
+  },
+  "ff4d1f1e6447d2e10af41055da50f4f5fb7a830f702bbf53ad935642b1845d16": {
+    "train": [
+      "Random Background/34/159.jpg"
+    ],
+    "validation": [
+      "Random Background/34/158.jpg"
+    ]
+  },
+  "ff50f5ac497633ffdcbd8c360c871ecd1d3b8f5cb1fcf84a9464cab8115798d1": {
+    "train": [
+      "Random Background/27/408.jpg"
+    ],
+    "validation": [
+      "Random Background/27/407.jpg"
+    ]
+  },
+  "ff8b3e0aaf47316d5414d3999800434220d5d9810254b289e5e9bc9016b12dfe": {
+    "train": [
+      "Random Background/34/458.jpg"
+    ],
+    "validation": [
+      "Random Background/34/459.jpg"
+    ]
+  },
+  "ffe7939601ebbffd00c9bbeb7714705311d19dbec50353ef6031cf8ca6ecbe24": {
+    "test": [
+      "Random Background/27/298.jpg"
+    ],
+    "train": [
+      "Random Background/27/297.jpg"
+    ]
+  }
+}

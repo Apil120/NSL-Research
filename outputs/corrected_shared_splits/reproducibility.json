@@ -1,0 +1,19 @@
+﻿{
+    "seed":  42,
+    "passes":  true,
+    "before":  {
+                   "test_manifest.csv":  "96393AEA8AFC7721C034DEBBFE2FE19B5F97D61C657CEED4A97DB53A7ADB643C",
+                   "image_duplicate_audit.json":  "4E1EC02FB0DC1039E278F16C483E42B8DD6EB0E9AB579CDDEB1DEB8D828B3C91",
+                   "validation_manifest.csv":  "B40935B55B76C334B0EFAD7B3676C0DD4489B6D544A1DB2E8BA57B24DE25D348",
+                   "verification.json":  "70351899CAC2F5D2E9F8F29DE7D177FC9E0CDD68A83A34E9DAD3A84F01BD21C6",
+                   "train_manifest.csv":  "81BD24527302BBFAB4CF0E0BF29DA7DA1C0358626AF612074772DC75F28DF08D"
+               },
+    "after":  {
+                  "train_manifest.csv":  "81bd24527302bbfab4cf0e0bf29da7da1c0358626af612074772dc75f28df08d",
+                  "image_duplicate_audit.json":  "4e1ec02fb0dc1039e278f16c483e42b8dd6eb0e9ab579cddeb1deb8d828b3c91",
+                  "verification.json":  "70351899cac2f5d2e9f8f29de7d177fc9e0cdd68a83a34e9dad3a84f01bd21c6",
+                  "test_manifest.csv":  "96393aea8afc7721c034debbfe2fe19b5f97d61c657ceed4a97db53a7adb643c",
+                  "validation_manifest.csv":  "b40935b55b76c334b0efad7b3676c0dd4489b6d544a1db2e8ba57b24de25d348"
+              },
+    "method":  "Two seed-42 generations with identical manifest and audit SHA-256 checksums"
+}

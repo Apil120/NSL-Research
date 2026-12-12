@@ -1,0 +1,10 @@
+.venv/
+dataset/
+**/__pycache__/
+.cache/
+*.h5
+*.pt
+*.pth
+*.ckpt
+outputs/**/checkpoints/
+outputs/**/models/
